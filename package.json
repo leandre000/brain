@@ -9,13 +9,15 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "concurrently \"cd api && bun run dev\" \"cd web && bun run dev\""
+    "dev": "node init && concurrently \"cd api && bun run dev\" \"cd web && bun run dev\""
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "packageManager": "bun@1.2.2",
   "devDependencies": {
-    "concurrently": "^9.2.0"
+    "concurrently": "^9.2.0",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
   }
 }
